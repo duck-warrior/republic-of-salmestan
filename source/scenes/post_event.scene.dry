@@ -396,6 +396,9 @@ if (Q.bvp_r) Q.z_r_last = Q.bvp_r;
 if (Q.dnvp_r) Q.dnvp_r_last = Q.dnvp_r;
 if (Q.other_r) Q.other_r_last = Q.other_r;
 if (Q.nvf_r) Q.nvf_r_last = Q.nvf_r;
+if (Q.amc_r) Q.amc_r_last = Q.amc_r;
+if (Q.csu_r) Q.csu_r_last = Q.csu_r;
+if (Q.fsf_r) Q.fsf_r_last = Q.fsf_r;
 
 if (Q.dstp_dnef) {
     Q.ddp_relation = Q.dnef_relation;

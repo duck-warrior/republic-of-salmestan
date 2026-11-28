@@ -382,6 +382,7 @@ blockquote+blockquote.attribution {
   background-repeat: no-repeat;
   background-attachment: fixed;
   background-size: cover;
+  background-position: center;
   overflow: hidden;
 }
 
@@ -922,4 +923,51 @@ th {
 
 .progress-text {
   margin-top: 10px;
+}
+
+/* Control colours of parties directly through here (NOT for elections) */
+
+#sdlp{
+  Font-size:Rem;
+  color:#ff0000;
+}
+
+#pep{
+  Font-size:Rem;
+  color:rgb(72, 116, 44);
+}
+
+#sp{
+  Font-size:Rem;
+  color:rgb(140, 26, 17);
+}
+
+#prp{
+  Font-size:Rem;
+  color:rgb(155, 82, 119);
+}
+
+#rp{
+  Font-size:Rem;
+  color:rgb(241, 158, 56);
+}
+
+#nsf{
+  Font-size:Rem;
+  color:rgb(112, 66, 22);
+}
+
+#amc {
+  Font-size:Rem;
+  color:rgb(84, 128, 140);
+}
+
+#csu {
+  Font-size:Rem;
+  color:rgb(139, 125, 190);
+}
+
+#fsf {
+  Font-size:Rem;
+  color:rgb(120, 166, 90);
 }
