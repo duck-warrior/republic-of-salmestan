@@ -952,6 +952,11 @@ th {
   color:rgb(241, 158, 56);
 }
 
+#kons {
+  Font-size:Rem;
+  color:rgb(0, 0, 245);
+}
+
 #nsf{
   Font-size:Rem;
   color:rgb(112, 66, 22);
@@ -967,7 +972,7 @@ th {
   color:rgb(139, 125, 190);
 }
 
-#fsf {
+#bbl {
   Font-size:Rem;
   color:rgb(120, 166, 90);
 }

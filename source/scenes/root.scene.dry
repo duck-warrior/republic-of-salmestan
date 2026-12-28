@@ -358,6 +358,27 @@ Q.catholics_spd_old = 20;
 // note: the Z figures also include the BVP (Bavarian people's party), update: BVP doesn't exist in our game so i have removed them from the game (tried my best).
 // since they were ideologically similar, but they were separate parties.
 // They did not have a CDU/CSU-style relationship.
+
+Q.spd_seats = 25;
+Q.kpd_seats = 45;
+Q.z_seats = 88;
+Q.z_minus_bvp_seats = 69;
+Q.bvp_seats = 19;
+Q.ddp_seats = 32;
+Q.dvp_seats = 51;
+Q.wp_seats = 12;
+Q.dnvp_seats = 103;
+Q.nsdap_seats = 14;
+Q.dbp_seats = 5;
+Q.cnblp_seats = 8;
+Q.other_seats = 4;
+Q.amc_seats = 0;
+Q.csu_seats = 0;
+Q.fsf_seats = 0;
+
+Q.old_z_minus_bvp_seats = 69;
+Q.old_bvp_seats = 19;
+
 Q.spd_r = 26.5;
 Q.kpd_r = 9.1;
 Q.z_r = 17.8;
@@ -445,6 +466,25 @@ Q.old_amc_r_prussia = 0;
 Q.old_csu_r_prussia = 0;
 Q.old_fsf_r_prussia = 0;
 
+// old landtag seats PRUSSIA
+Q.kpd_pl = 9.8;
+Q.spd_pl = 25.3;
+Q.aspd_pl = 0.0;
+Q.z_pl = 18.0;
+Q.csrp_pl = 0.0;
+Q.dbp_pl = 0.0;
+Q.ddp_pl = 6.0;
+Q.dvp_pl = 10.0;
+Q.csvd_pl = 0.0;
+Q.wp_pl = 2.5;
+Q.cnblp_pl = 0.0;
+Q.kvp_pl = 0.0;
+Q.dnvp_pl = 24.2;
+Q.dnf_pl = 0.0;
+Q.nsdap_pl = 2.5;
+Q.other_pl = 1.7;
+
+
 // old election votes PRUSSIA
 Q.previous_spd_last_election_votes_prussia = 24.9;
 Q.previous_kpd_last_election_votes_prussia = 9.6;
@@ -471,6 +511,7 @@ Q.csu_vote = 0;
 Q.fsf_vote = 0;
 
 // sapd isn't formed yet, but it may be formed
+
 Q.sapd_r = 0;
 Q.old_sapd_r = 0;
 Q.sapd_r_prussia = 0;
